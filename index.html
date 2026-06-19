@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện ảnh có thể truy cập</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="gallery.js"></script>
+</head>
+<body>
+    <h1>Thư viện ảnh của tôi</h1>
+    
+    <!-- Khu vực hiển thị ảnh lớn và văn bản -->
+    <div id="image">
+        Di chuột hoặc dùng phím Tab di chuyển đến một hình ảnh để hiển thị ở đây.
+    </div>
+
+    <!-- Danh sách 6 hình ảnh -->
+    <div class="gallery">
+        <!-- Bước 2 & 6: Sử dụng 6 ảnh, có text alt, thêm onfocus và onblur -->
+        <img class="preview" alt="Phong cảnh miền núi hùng vĩ" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+             
+        <img class="preview" alt="Bãi biển nhiệt đới lúc hoàng hôn" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+             
+        <img class="preview" alt="Khu rừng mùa thu ngập lá vàng" src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+             
+        <img class="preview" alt="Thành phố hiện đại về đêm" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+             
+        <img class="preview" alt="Ly cà phê nóng trên bàn gỗ" src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+             
+        <img class="preview" alt="Chú chó nhỏ đang chơi đùa" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=200&q=80" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#image {
+    width: 500px;
+    height: 350px;
+    border: 3px solid #333;
+    background-color: #ddd;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #fff;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.preview {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi hover chuột */
+.preview:hover {
+    border: 3px solid #ff6600;
+}
+
+/* Hiệu ứng khi focus bằng bàn phím (Quan trọng cho Accessibility) */
+.preview:focus {
+    border: 3px solid #0055ff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 85, 255, 0.6);
+}
